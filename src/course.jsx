@@ -1,26 +1,17 @@
 import React from "react";
 import "./Course.css";
 
-const Course = () => {
+const Course = (props) => {
   return (
     <div className="course_parent">
       <div className="course_banner">
-        <h2>Learners Today, Leaders Tomorrow</h2>
-
-        <p>
-          With our continuous research and development, we provide
-          <br />
-          you with an excellent Aptitude training.
-        </p>
+        <h2>{props.heading}</h2>
+        <p>{props.description}</p>
       </div>
 
       <div className="course_content">
-        <h1>Our Courses</h1>
-
-        <p>
-          Explore a wide range of curated courses for every learner. Structured
-          to enhance knowledge, skills, and career growth.
-        </p>
+        <h1>{props.title}</h1>
+        <p>{props.subtitle}</p>
       </div>
     </div>
   );

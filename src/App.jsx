@@ -1,36 +1,37 @@
 import React from "react";
 import "./App.css";
 import Course from "./Course";
+import data from "./data";
 
 function App() {
   return (
     <div>
       <div className="parent">
-        <h1>Aptitude Guru Hem</h1>
+
+        <h1>{data.mainHeading}</h1>
 
         <h2>
-          At AGH, we shape futures and build skills that
+          {data.subHeading}
           <br />
-          <span>ignite your career journey.</span>
+          <span>{data.highlightText}</span>
         </h2>
 
-        <p>
-          Where Success Meets Opportunity! Are you ready to embark on a
-          transformative journey towards success? At Aptitude Guru Hem, we are
-          committed to providing you with the essential skills and knowledge to
-          excel in your professional endeavors. Our expert training in aptitude
-          and coding equips you to conquer every challenge, from company
-          interview assessments to prestigious coding platforms like{" "}
-          <u>LeetCode</u>, <u>GeeksForGeeks</u>, <u>HackerRank</u>, and more.
-        </p>
+        <p>{data.mainDescription}</p>
 
         <div className="buttons">
-          <button className="btn1">Start Your Learning</button>
-          <button className="btn2">Join a Live Demo</button>
+          <button className="btn1">{data.buttonOne}</button>
+          <button className="btn2">{data.buttonTwo}</button>
         </div>
+
       </div>
 
-      <Course />
+      <Course
+        heading={data.courseHeading}
+        description={data.courseDescription}
+        title={data.courseTitle}
+        subtitle={data.courseSubtitle}
+      />
+
     </div>
   );
 }
