@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.parent {
+  width: 100%;
+  min-height: 650px;
+  background-color: white;
+  text-align: center;
+  padding: 70px 10%;
+}
+
+/* Main Heading */
+
+.parent h1 {
+  color: #f52d50;
+  font-size: 64px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+/* Sub Heading */
+
+.parent h2 {
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 1.4;
+  margin-bottom: 50px;
+}
+
+.parent h2 span {
+  color: #ed6380;
+  font-style: italic;
+}
+
+/* Paragraph */
+
+.parent p {
+  color: #718096;
+  font-size: 21px;
+  line-height: 1.6;
+  letter-spacing: 0.5px;
+  margin-bottom: 40px;
+}
+
+/* Buttons */
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.buttons button {
+  padding: 13px 20px;
+  border: none;
+  border-radius: 7px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn1 {
+  background-color: #e9e9e9;
+  color: black;
+}
+
+.btn2 {
+  background-color: #fa294d;
+  color: white;
+}
